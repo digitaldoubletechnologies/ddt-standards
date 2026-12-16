@@ -102,5 +102,4 @@ Open an issue to propose changes or request discussion.
 
 ---
 
-*All concepts and materials © 2026 DDT / Digital Double Technologies. 
-Proprietary & Confidential.*
+© 2026 Digital Double Technologies. The files in this repository are licensed under the Apache License 2.0; see LICENSE. No other rights are granted.
